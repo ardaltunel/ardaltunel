@@ -20,7 +20,7 @@
 - 👤 Profile and background: [About Arda Altunel](https://ardaltunel.vercel.app/hakkimda/)
 - 💻 Source-backed project notes: [Omni Tools](https://ardaltunel.vercel.app/projeler/omni-tools/) · [Blog Platform](https://ardaltunel.vercel.app/projeler/blog-platformu/)
 - 📄 LinkedIn: [Arda Altunel](https://www.linkedin.com/in/ardaltunel/)
-- 📫 Reach me at: **arifardaaltunel@gmail.com**
+- 📫 Reach me at: **a.arda.altunel@gmail.com**
 
 <br clear="right" />
 
