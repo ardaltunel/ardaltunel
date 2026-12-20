@@ -40,16 +40,6 @@
     "url": "https://bionluk.com/ardaltunel/web-sitenizdeki-hatalari-tespit-eder-ve-gideririm-536375"
   },
   {
-    "title": "ingilizce–türkçe hızlı ve doğru çeviri yaparım",
-    "description": "Merhaba 👋 Türkçe ve İngilizce arasında özenli, doğal ve anlaşılır çeviri hizmeti sunuyorum. Çeviri…",
-    "price": "1.000TL",
-    "priceValue": 1000,
-    "duration": 1,
-    "revision": 1,
-    "image": "assets/img/services/68bacc78-d82c-4be7-b6d2-22bff9adf98e.png",
-    "url": "https://bionluk.com/ardaltunel/ingilizce-turkce-hizli-ve-dogru-ceviri-yaparim-832906"
-  },
-  {
     "title": "seo uyumlu blog yazısı yaparım",
     "description": "Merhaba 👋 Web siteniz için SEO uyumlu, özgün ve okuyucu odaklı blog içerikleri hazırlıyorum. İçerik…",
     "price": "1.000TL",
@@ -58,5 +48,15 @@
     "revision": 1,
     "image": "assets/img/services/715f8fb9-73fc-4574-babe-1adaf65b9835.png",
     "url": "https://bionluk.com/ardaltunel/seo-uyumlu-blog-yazisi-yaparim-832900"
+  },
+  {
+    "title": "ingilizce–türkçe hızlı ve doğru çeviri yaparım",
+    "description": "Merhaba 👋 Türkçe ve İngilizce arasında özenli, doğal ve anlaşılır çeviri hizmeti sunuyorum. Çeviri…",
+    "price": "1.000TL",
+    "priceValue": 1000,
+    "duration": 1,
+    "revision": 1,
+    "image": "assets/img/services/68bacc78-d82c-4be7-b6d2-22bff9adf98e.png",
+    "url": "https://bionluk.com/ardaltunel/ingilizce-turkce-hizli-ve-dogru-ceviri-yaparim-832906"
   }
 ]
