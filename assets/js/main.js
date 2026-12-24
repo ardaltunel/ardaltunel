@@ -400,7 +400,9 @@
                 if (!answer) {
                     throw new Error("Chat response is empty or invalid");
                 }
-                return answer;
+                // The standalone backup can still serve an older portfolio snapshot.
+                const email = chatbot.dataset.contactEmail;
+                return email ? answer.replace(/\barifardaaltunel@gmail\.com\b/gi, email) : answer;
             } catch {
                 const error = new Error("Chat request failed");
                 error.retryable = retryable;

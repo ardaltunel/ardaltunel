@@ -95,6 +95,12 @@ test("provider HTTP failures, malformed JSON and empty output fail over to Cloud
   }
 });
 
+test("stale backup contact details are corrected without changing other addresses", async () => {
+  global.fetch = async () => workerSuccess("ARIFARDAALTUNEL@gmail.com / other@example.org");
+  const reply = await generateReply(input());
+  assert.equal(reply.answer, knowledgeBase.contact.email + " / other@example.org");
+});
+
 test("missing OpenAI credentials still use the Cloudflare backup", async () => {
   const calls = [];
   global.fetch = async (url) => { calls.push(url); return workerSuccess(); };

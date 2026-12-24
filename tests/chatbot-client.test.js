@@ -58,6 +58,7 @@ function createChat({ hostname = "ardaltunel.vercel.app", metaEndpoint, override
     };
     chatbot.querySelector = (selector) => elements[selector] || null;
     chatbot.querySelectorAll = () => [];
+    chatbot.dataset.contactEmail = "a.arda.altunel@gmail.com";
     const document = {
         head: new Element(),
         body: new Element(),
@@ -264,6 +265,18 @@ for (const [name, options, expected] of [
         assert.deepEqual(chat.requests.map(({ url }) => url), ["https://example.com/primary", expected]);
     });
 }
+
+test("a direct backup reply uses the current portfolio address", async () => {
+    let first = true;
+    const chat = createChat({ fetchImpl: async () => {
+        if (!first) return ok("Mail: arifardaaltunel@gmail.com");
+        first = false;
+        return { ok: false, status: 503 };
+    } });
+    chat.submit();
+    await chat.settle();
+    assert.equal(visibleText(chat.messages.children.at(-1)), "Mail: a.arda.altunel@gmail.com");
+});
 
 test("deduplicates primary and fallback URLs", async () => {
     const chat = createChat({ fallbackOverride: " /api/chat ", fetchImpl: async () => ({ ok: false, status: 503 }) });
