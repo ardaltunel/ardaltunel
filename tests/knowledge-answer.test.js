@@ -62,7 +62,7 @@ test("missing knowledge fields never fabricate profile facts or contact details"
     const answer = buildKnowledgeAnswer(question, minimal);
     assert.ok(answer.includes("doğrulanmış bilgi bulunmuyor"), question);
     assert.ok(!answer.includes("undefined"), question);
-    assert.ok(!answer.includes("arifardaaltunel@gmail.com"), question);
+    assert.ok(!answer.includes("a.arda.altunel@gmail.com"), question);
   }
   assert.ok(buildKnowledgeAnswer("Merhaba", null).length > 0);
 });

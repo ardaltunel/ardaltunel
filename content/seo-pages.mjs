@@ -49,7 +49,7 @@ export const seoPages = [
         ],
         links: [
           { label: "Web geliştirme hizmetleri", url: "/hizmetler/" },
-          { label: "E-posta ile iletişim", url: "mailto:arifardaaltunel@gmail.com" },
+          { label: "E-posta ile iletişim", url: "mailto:a.arda.altunel@gmail.com" },
         ],
       },
     ],
@@ -107,7 +107,7 @@ export const seoPages = [
         ],
         links: [
           { label: "Hizmetlerimi inceleyin", url: "/hizmetler/" },
-          { label: "Projenizi e-posta ile paylaşın", url: "mailto:arifardaaltunel@gmail.com" },
+          { label: "Projenizi e-posta ile paylaşın", url: "mailto:a.arda.altunel@gmail.com" },
         ],
       },
     ],
@@ -154,7 +154,7 @@ export const seoPages = [
         ],
         links: [
           { label: "Proje örneklerim", url: "/projeler/" },
-          { label: "E-posta ile proje görüşmesi", url: "mailto:arifardaaltunel@gmail.com" },
+          { label: "E-posta ile proje görüşmesi", url: "mailto:a.arda.altunel@gmail.com" },
         ],
       },
       {

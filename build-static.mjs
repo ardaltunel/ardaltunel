@@ -543,7 +543,7 @@ const buildChatbotContext = (services, projects) => ({
   ],
   languages: ["Turkce - Ana dil", "Ingilizce - Sinirli calisma yetkinligi"],
   contact: {
-    email: "arifardaaltunel@gmail.com",
+    email: "a.arda.altunel@gmail.com",
     phone: "+90 545 648 25 30",
     linkedin: "https://linkedin.com/in/ardaltunel/",
     github: "https://github.com/ardaltunel/",

@@ -47,7 +47,7 @@ export const aiProfile = {
   projectsUrl: `${canonicalUrl}projeler/`,
   servicesUrl: `${canonicalUrl}hizmetler/`,
   contact: {
-    email: "arifardaaltunel@gmail.com", linkedin: "https://linkedin.com/in/ardaltunel/",
+    email: "a.arda.altunel@gmail.com", linkedin: "https://linkedin.com/in/ardaltunel/",
     github: "https://github.com/ardaltunel/", bionluk: "https://bionluk.com/ardaltunel",
   },
   selectedProjects: [
@@ -91,7 +91,7 @@ export const aiProfile = {
     { language: "tr", question: "Arda Altunel kimdir?", answer: "Arda Altunel, İstanbul merkezli bir Full Stack Developer ve Frontend Developer'dır. Responsive web siteleri ve web uygulamaları geliştirir." },
     { language: "tr", question: "Arda Altunel hangi teknolojilerle çalışıyor?", answer: "React, JavaScript, PHP, MySQL ve Supabase temel çalışma araçları arasındadır. REST API entegrasyonu, responsive arayüz ve içerik yönetimi akışları üzerinde çalışır." },
     { language: "tr", question: "Arda Altunel'in portfolyosunda hangi projeler var?", answer: "Portfolyoda Omni Tools, Blog Platformu ve Emlak Kraliçeleri yer alır. Omni Tools ve Blog projelerinin kaynak kodu GitHub'da paylaşılır." },
-    { language: "tr", question: "Arda Altunel'e nasıl ulaşabilirim?", answer: "Web projeleri için arifardaaltunel@gmail.com adresinden, LinkedIn'deki ardaltunel profilinden veya Bionluk üzerinden iletişime geçebilirsiniz." },
+    { language: "tr", question: "Arda Altunel'e nasıl ulaşabilirim?", answer: "Web projeleri için a.arda.altunel@gmail.com adresinden, LinkedIn'deki ardaltunel profilinden veya Bionluk üzerinden iletişime geçebilirsiniz." },
     { language: "en", question: "Who is Arda Altunel?", answer: "Arda Altunel is a Full Stack Developer and Frontend Developer based in Istanbul, Türkiye. He works with React, JavaScript, PHP, MySQL and Supabase on responsive websites and web applications." },
     { language: "en", question: "What projects are listed in Arda Altunel's portfolio?", answer: "His portfolio lists Omni Tools, a multi-tool web application with search and category filters; Blog Platformu, a JavaScript and Supabase blog platform; and Emlak Kraliçeleri, a full stack real estate web project." },
   ],

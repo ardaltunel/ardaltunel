@@ -12,7 +12,7 @@ const fallbackContext = {
     summary: "Arda Altunel React, JavaScript, PHP, MySQL ve Supabase ile responsive web uygulamaları geliştiren, WEATRA deneyimine sahip bir Full Stack Developer.",
   },
   contact: {
-    email: "arifardaaltunel@gmail.com",
+    email: "a.arda.altunel@gmail.com",
     linkedin: "https://linkedin.com/in/ardaltunel/",
     github: "https://github.com/ardaltunel/",
     bionluk: "https://bionluk.com/ardaltunel",

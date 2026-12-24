@@ -108,7 +108,7 @@ test("Cloudflare Worker never proxies to itself when its AI binding is missing",
     const body = await response.json();
     assert.equal(response.status, 200);
     assert.equal(body.provider, "knowledge-base");
-    assert.match(body.answer, /arifardaaltunel@gmail\.com/);
+    assert.match(body.answer, /a\.arda\.altunel@gmail\.com/);
   } finally {
     global.fetch = originalFetch;
   }
